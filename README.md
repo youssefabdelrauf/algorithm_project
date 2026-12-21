@@ -18,6 +18,22 @@
 
 ---
 
+## Live Demo
+
+<div align="center">
+
+<img src="assets/live_demo.gif" alt="PhysioApp Live Demo Walkthrough" width="840"/>
+
+<br/>
+
+<sub>Full walkthrough: Welcome screen → exercise selection & budget setup (7.0 pts) → Key Steps & 1-by-1 DP tables → recommended workout, guided timer, and report exports.</sub>
+
+**[Download / View Full 720p MP4 Recording](assets/Screen%20Recording%202026-12-21%20141218.mp4)**
+
+</div>
+
+---
+
 ## Overview
 
 **PhysioApp** helps clinicians and patients select the most beneficial combination of bodyweight rehabilitation exercises without exceeding a patient's daily fatigue tolerance.
@@ -105,8 +121,10 @@ Algorithm_project/
 ├── gui.py                                  # 4-page Tkinter desktop UI (PhysioApp) & Guided Workout modal
 ├── bodyweight_exercises_three_columns.csv  # Exercise dataset (Exercise, Benefit, Fatigue)
 ├── Project2_Algorithm.ipynb                # Jupyter / Colab notebook version of the DP algorithm
-├── assets/                                 # Hero banner & exercise thumbnails
+├── assets/                                 # Hero banner, exercise thumbnails & demo media
 │   ├── hero_physio.jpg
+│   ├── live_demo.gif
+│   ├── Screen Recording 2026-12-21 141218.mp4
 │   ├── bodyweight_squat.jpg
 │   ├── forward_lunge.jpg
 │   ├── knee_push_up.jpg

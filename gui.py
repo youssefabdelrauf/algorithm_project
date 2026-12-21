@@ -490,9 +490,8 @@ class PhysioApp:
         if not table:
             return
         budget = len(table[0]) - 1
-        row_names = ["Base / Initial"] + self.current_active_exercises
-        base_row = [0] * (budget + 1)
-        all_rows = [base_row] + table[1:]
+        row_names = self.current_active_exercises
+        all_rows = table[1:]
 
         if self.show_all_cols:
             cols = ["Exercise"] + [str(c) for c in range(budget + 1)]
